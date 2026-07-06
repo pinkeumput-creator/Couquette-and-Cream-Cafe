@@ -1,0 +1,116 @@
+<!-- ============================================================
+     COQUETTE & CREAM CAFE — EMBED CODE
+     Cara pakai:
+     1. Tempel kode ini di halaman HTML manapun
+     2. Atau gunakan di Google Sites via "Embed" > "Embed code"
+     3. Sesuaikan width & height sesuai kebutuhanmu
+     ============================================================ -->
+
+<!-- OPTION 1: iframe dari file lokal (jika file di-host di server) -->
+<iframe
+  src="coquette-cream-final.html"
+  width="100%"
+  height="900px"
+  frameborder="0"
+  scrolling="yes"
+  style="border:none; width:100%; min-height:900px; display:block;"
+  title="Coquette & Cream Cafe Website"
+  loading="lazy"
+></iframe>
+
+
+<!-- ============================================================
+     OPTION 2: Embed langsung via srcdoc (untuk Google Sites /
+     platform yang tidak izinkan file upload — paste HTML di sini)
+     ============================================================ -->
+<!--
+  Di Google Sites:
+  1. Klik Insert > Embed
+  2. Pilih tab "Embed code"
+  3. Paste seluruh isi file coquette-cream-final.html
+  4. Klik Next > Insert
+-->
+
+
+<!-- ============================================================
+     OPTION 3: Full inline embed (self-contained, no server needed)
+     Tempel langsung ke dalam <body> halaman lain
+     ============================================================ -->
+<div id="coquette-embed-wrapper" style="width:100%;overflow:hidden;position:relative;">
+  <iframe
+    id="coquette-frame"
+    src="coquette-cream-final.html"
+    frameborder="0"
+    scrolling="yes"
+    style="
+      width: 100%;
+      height: 100vh;
+      min-height: 800px;
+      border: none;
+      display: block;
+    "
+    title="Coquette & Cream Cafe"
+    loading="lazy"
+    allowfullscreen
+  ></iframe>
+  <script>
+    // Auto-resize iframe to fit content height
+    (function() {
+      var frame = document.getElementById('coquette-frame');
+      frame.addEventListener('load', function() {
+        try {
+          var h = frame.contentWindow.document.body.scrollHeight;
+          frame.style.height = h + 'px';
+        } catch(e) {
+          frame.style.height = '100vh';
+        }
+      });
+    })();
+  </script>
+</div>
+
+
+<!-- ============================================================
+     OPTION 4: Google Sites — Embed via URL
+     Jika kamu hosting file di GitHub Pages / Netlify / Vercel:
+     
+     1. Upload coquette-cream-final.html ke GitHub repo (public)
+     2. Aktifkan GitHub Pages di Settings > Pages
+     3. URL kamu akan jadi:
+        https://<username>.github.io/<repo>/coquette-cream-final.html
+     4. Di Google Sites: Insert > Embed > By URL > paste URL tersebut
+     ============================================================ -->
+
+
+<!-- ============================================================
+     OPTION 5: Responsive embed untuk mobile
+     ============================================================ -->
+<style>
+  .coquette-responsive-embed {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding-top: 177.78%; /* 9:16 ratio untuk mobile */
+  }
+  @media (min-width: 768px) {
+    .coquette-responsive-embed {
+      padding-top: 56.25%; /* 16:9 ratio untuk desktop */
+    }
+  }
+  .coquette-responsive-embed iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+</style>
+<div class="coquette-responsive-embed">
+  <iframe
+    src="coquette-cream-final.html"
+    frameborder="0"
+    scrolling="yes"
+    title="Coquette & Cream Cafe"
+    loading="lazy"
+  ></iframe>
+</div>
